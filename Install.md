@@ -11,3 +11,5 @@
 
 ### Test route
 * Get all books '<base_url>/bookshelf/books'
+* All available routes can be found in the api.php file
+
